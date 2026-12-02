@@ -1,60 +1,54 @@
 {
   "skills": {
+    "notchlet-cli": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "1f014b50affd030bed81fe9e688ebc0f3d3778239196f107806613e405bd940b"
+    },
+    "notchlet-close": {
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "6c18a08df2439d8b9e4de9318efa17af6a1a01e335f13b770136b055650e6417"
+    },
     "notchlet-deliver": {
-      "source": "mbintangr/notchlet-skills",
-      "commit": "580fae3cfcf5f46868b2b795fe4ec9e0f629a707",
-      "sourceType": "github",
-      "skillPath": "skills/notchlet-deliver/SKILL.md",
-      "computedHash": "83ec1b278f5c3515b99cfe21fca362b9d9858609fbcd88e3fa9423b39d5d054b"
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "d0a444dd35fdee8d7a9d0d95f79174f796e557f050f55d48dab7069152ff4361"
     },
     "notchlet-implement": {
-      "source": "mbintangr/notchlet-skills",
-      "commit": "580fae3cfcf5f46868b2b795fe4ec9e0f629a707",
-      "sourceType": "github",
-      "skillPath": "skills/notchlet-implement/SKILL.md",
-      "computedHash": "aa4fd302538905b255074b17e6f6de9663ae075a8058e1c3c56341e00365e878"
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "254ee3a555291b7244aa75ec194f4e71dc068b1d8427a6997923b4096ab2fd13"
     },
     "notchlet-init": {
-      "source": "mbintangr/notchlet-skills",
-      "commit": "f735e9bb3a380dcef13b9aa5954915a2b9523673",
-      "sourceType": "github",
-      "skillPath": "skills/notchlet-init/SKILL.md",
-      "computedHash": "aa3755c259e57f7e69f510b518de3f251654d16f4e7a8c8052537c43d8584279"
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "151e3cc344e819f0996284d23c41dbfd5bc772341345e5de095f51b438938fc7"
     },
     "notchlet-mcp": {
-      "source": "mbintangr/notchlet-skills",
-      "commit": "f735e9bb3a380dcef13b9aa5954915a2b9523673",
-      "sourceType": "github",
-      "skillPath": "skills/notchlet-mcp/SKILL.md",
-      "computedHash": "97ca3e77f404609c1ca9f06603b9ce767b37667050531d37c8dd998b461b5d88"
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "58e3584537995762d299504f2d72d24af7d9306171e78b40d7d1460e793adb7d"
     },
     "notchlet-plan": {
-      "source": "mbintangr/notchlet-skills",
-      "commit": "580fae3cfcf5f46868b2b795fe4ec9e0f629a707",
-      "sourceType": "github",
-      "skillPath": "skills/notchlet-plan/SKILL.md",
-      "computedHash": "3b0152ea2163b658c67a2b6156916059bfd9ff27b61309e386ebf17d4b3d8163"
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "1e3c2163689acbbfea23ab5f112b24fc09c507c47ec1f7a79ee9d5e00e0a4d65"
     },
     "notchlet-platform": {
-      "source": "mbintangr/notchlet-skills",
-      "commit": "580fae3cfcf5f46868b2b795fe4ec9e0f629a707",
-      "sourceType": "github",
-      "skillPath": "skills/notchlet-platform/SKILL.md",
-      "computedHash": "9eeb5ebb62b9409f5cbc3d82a2576249d6da0e96a60b1d552635cca3b6f2d005"
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "e5d9ee4a55d0c8380cba5ff632a53bf6f23b4cddca2c39dcb8eea9b013e2875e"
     },
     "notchlet-review": {
-      "source": "mbintangr/notchlet-skills",
-      "commit": "580fae3cfcf5f46868b2b795fe4ec9e0f629a707",
-      "sourceType": "github",
-      "skillPath": "skills/notchlet-review/SKILL.md",
-      "computedHash": "1eda20eb785caecdee752db5d24528008cb34e182b2f8e60cf28acfba5ef6063"
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "8511b2b5f2ff8dcd406ce19bb71381d6246709c83477b0e934ea05c24dc9b5aa"
     },
     "notchlet-super": {
-      "source": "mbintangr/notchlet-skills",
-      "commit": "f735e9bb3a380dcef13b9aa5954915a2b9523673",
-      "sourceType": "github",
-      "skillPath": "skills/notchlet-super/SKILL.md",
-      "computedHash": "c9be5a6e97fabc5ad330f2cc417b591e4fe7d2a061691e69784573d4004f0acf"
+      "source": ".",
+      "sourceType": "local",
+      "computedHash": "9895de7001dafa35739733229b8641b8aacb12e54a14824ff84705c96c9b36c8"
     }
   },
   "aliases": {

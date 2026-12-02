@@ -30,12 +30,12 @@ test('client guidance install/upgrade previews are idempotent and preserve unman
       const preview = await installClientGuidance(root, client);
       assert.equal(preview.action, 'install');
       assert.equal(preview.applied, false);
-      assert.equal(preview.results.length, 8);
+      assert.equal(preview.results.length, 10);
       assert.equal(preview.results.every(r => r.applied === false), true);
       const applied = await installClientGuidance(root, client, { apply: true });
       assert.equal(applied.action, 'install');
       assert.equal(applied.applied, true);
-      assert.equal(applied.results.length, 8);
+      assert.equal(applied.results.length, 10);
       assert.equal(applied.results.every(r => r.applied === true), true);
       assert.equal((await installClientGuidance(root, client, { apply: true })).action, 'unchanged');
     }

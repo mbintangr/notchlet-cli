@@ -1,187 +1,231 @@
 {
   "manifestVersion": 1,
   "source": "skills/notchlet-super/SKILL.md",
-  "sourceVersion": "1.2.2",
-  "sourceSha256": "db67c63083172df8c3d02861e5e2fb27ad2bf3a9be5ed03fb3c374f93fa9bae6",
+  "sourceVersion": "1.2.3",
+  "sourceSha256": "8c6f1dcff478bb9d92959232c58f3fa364a664c2159db88adb5691638b4a38ba",
   "skillsRepo": "mbintangr/notchlet-skills",
-  "skillCount": 8,
+  "skillCount": 10,
   "skills": {
+    "notchlet-cli": {
+      "hash": "9e1c454c8787d81bc41ec3d10416223f24bf42321b23e5def81aee83388de1ef",
+      "path": "skills/notchlet-cli/SKILL.md"
+    },
+    "notchlet-close": {
+      "hash": "f523e5a5b115c67a6db86535a8ca0f459daf5c153ba6505c86a2c2cc37c6ec95",
+      "path": "skills/notchlet-close/SKILL.md"
+    },
     "notchlet-deliver": {
-      "hash": "e396099e0a9e2af9748a13293f062147dce6682a7df6b7a96a40fa1ebdb751b0",
+      "hash": "a82e2aebef03e76d3000dd0612e1e371409848ab03aec4e558973fac1331ce94",
       "path": "skills/notchlet-deliver/SKILL.md"
     },
     "notchlet-implement": {
-      "hash": "8a050d01e5abe49cce217bdc5ddf51952fccbfcd9c59379b33db27055dfc5600",
+      "hash": "a2c51ee84b4fff09177c8fa0ca66ebcd68d6328dd80492809ba481c62eb260f8",
       "path": "skills/notchlet-implement/SKILL.md"
     },
     "notchlet-init": {
-      "hash": "4aa279d5baaf158c680dac312b4aac8c434d1c9b4056a53f661f630d34170905",
+      "hash": "35d4e7747a3ed9360ccbf8f16fa64f3efc021db31fde1e0bafc129b99e2ef8a8",
       "path": "skills/notchlet-init/SKILL.md"
     },
     "notchlet-mcp": {
-      "hash": "c752fa6eac0198f9a9716ca8db4a1a35f0615a54a48d914c2145d1f066989dca",
+      "hash": "cb0278af2ad9b71bf2f10d466c81e1ef8e2e9f6378d8b6dc400b212123ba286a",
       "path": "skills/notchlet-mcp/SKILL.md"
     },
     "notchlet-plan": {
-      "hash": "da775576584e585d5743e60a6bbb5b436cbc1e0a8f9a61ead634e1baa35ac27d",
+      "hash": "8c88d521a2d4474deccbe4aa74fc3b5872a2819f8909e214c860325160b3dc00",
       "path": "skills/notchlet-plan/SKILL.md"
     },
     "notchlet-platform": {
-      "hash": "7cae8d0d8fe73058295f52b8cabd6b51688c23737bb2481545c9cd4c726a766d",
+      "hash": "271750157da20c4a9b28d141c31f56de9df4a487e705db0e86302b5ff0cf72c9",
       "path": "skills/notchlet-platform/SKILL.md"
     },
     "notchlet-review": {
-      "hash": "edb8027346cce8d2f352d7d6027dee24a402ebd68bd638fa0527d456530c0553",
+      "hash": "d9eccf10450bfdd917d20c8387dabf11307390b368517c57f213e135af04bafe",
       "path": "skills/notchlet-review/SKILL.md"
     },
     "notchlet-super": {
-      "hash": "db67c63083172df8c3d02861e5e2fb27ad2bf3a9be5ed03fb3c374f93fa9bae6",
+      "hash": "8c6f1dcff478bb9d92959232c58f3fa364a664c2159db88adb5691638b4a38ba",
       "path": "skills/notchlet-super/SKILL.md"
     }
   },
   "targets": [
     {
       "client": "opencode",
+      "path": "guidance/generated/opencode/notchlet-cli/SKILL.md",
+      "sha256": "9e1c454c8787d81bc41ec3d10416223f24bf42321b23e5def81aee83388de1ef",
+      "skill": "notchlet-cli"
+    },
+    {
+      "client": "opencode",
+      "path": "guidance/generated/opencode/notchlet-close/SKILL.md",
+      "sha256": "f523e5a5b115c67a6db86535a8ca0f459daf5c153ba6505c86a2c2cc37c6ec95",
+      "skill": "notchlet-close"
+    },
+    {
+      "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-deliver/SKILL.md",
-      "sha256": "e396099e0a9e2af9748a13293f062147dce6682a7df6b7a96a40fa1ebdb751b0",
+      "sha256": "a82e2aebef03e76d3000dd0612e1e371409848ab03aec4e558973fac1331ce94",
       "skill": "notchlet-deliver"
     },
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-implement/SKILL.md",
-      "sha256": "8a050d01e5abe49cce217bdc5ddf51952fccbfcd9c59379b33db27055dfc5600",
+      "sha256": "a2c51ee84b4fff09177c8fa0ca66ebcd68d6328dd80492809ba481c62eb260f8",
       "skill": "notchlet-implement"
     },
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-init/SKILL.md",
-      "sha256": "4aa279d5baaf158c680dac312b4aac8c434d1c9b4056a53f661f630d34170905",
+      "sha256": "35d4e7747a3ed9360ccbf8f16fa64f3efc021db31fde1e0bafc129b99e2ef8a8",
       "skill": "notchlet-init"
     },
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-mcp/SKILL.md",
-      "sha256": "c752fa6eac0198f9a9716ca8db4a1a35f0615a54a48d914c2145d1f066989dca",
+      "sha256": "cb0278af2ad9b71bf2f10d466c81e1ef8e2e9f6378d8b6dc400b212123ba286a",
       "skill": "notchlet-mcp"
     },
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-plan/SKILL.md",
-      "sha256": "da775576584e585d5743e60a6bbb5b436cbc1e0a8f9a61ead634e1baa35ac27d",
+      "sha256": "8c88d521a2d4474deccbe4aa74fc3b5872a2819f8909e214c860325160b3dc00",
       "skill": "notchlet-plan"
     },
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-platform/SKILL.md",
-      "sha256": "7cae8d0d8fe73058295f52b8cabd6b51688c23737bb2481545c9cd4c726a766d",
+      "sha256": "271750157da20c4a9b28d141c31f56de9df4a487e705db0e86302b5ff0cf72c9",
       "skill": "notchlet-platform"
     },
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-review/SKILL.md",
-      "sha256": "edb8027346cce8d2f352d7d6027dee24a402ebd68bd638fa0527d456530c0553",
+      "sha256": "d9eccf10450bfdd917d20c8387dabf11307390b368517c57f213e135af04bafe",
       "skill": "notchlet-review"
     },
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-super/SKILL.md",
-      "sha256": "db67c63083172df8c3d02861e5e2fb27ad2bf3a9be5ed03fb3c374f93fa9bae6",
+      "sha256": "8c6f1dcff478bb9d92959232c58f3fa364a664c2159db88adb5691638b4a38ba",
       "skill": "notchlet-super"
     },
     {
       "client": "claude-code",
+      "path": "guidance/generated/claude-code/notchlet-cli/SKILL.md",
+      "sha256": "9e1c454c8787d81bc41ec3d10416223f24bf42321b23e5def81aee83388de1ef",
+      "skill": "notchlet-cli"
+    },
+    {
+      "client": "claude-code",
+      "path": "guidance/generated/claude-code/notchlet-close/SKILL.md",
+      "sha256": "f523e5a5b115c67a6db86535a8ca0f459daf5c153ba6505c86a2c2cc37c6ec95",
+      "skill": "notchlet-close"
+    },
+    {
+      "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-deliver/SKILL.md",
-      "sha256": "e396099e0a9e2af9748a13293f062147dce6682a7df6b7a96a40fa1ebdb751b0",
+      "sha256": "a82e2aebef03e76d3000dd0612e1e371409848ab03aec4e558973fac1331ce94",
       "skill": "notchlet-deliver"
     },
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-implement/SKILL.md",
-      "sha256": "8a050d01e5abe49cce217bdc5ddf51952fccbfcd9c59379b33db27055dfc5600",
+      "sha256": "a2c51ee84b4fff09177c8fa0ca66ebcd68d6328dd80492809ba481c62eb260f8",
       "skill": "notchlet-implement"
     },
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-init/SKILL.md",
-      "sha256": "4aa279d5baaf158c680dac312b4aac8c434d1c9b4056a53f661f630d34170905",
+      "sha256": "35d4e7747a3ed9360ccbf8f16fa64f3efc021db31fde1e0bafc129b99e2ef8a8",
       "skill": "notchlet-init"
     },
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-mcp/SKILL.md",
-      "sha256": "c752fa6eac0198f9a9716ca8db4a1a35f0615a54a48d914c2145d1f066989dca",
+      "sha256": "cb0278af2ad9b71bf2f10d466c81e1ef8e2e9f6378d8b6dc400b212123ba286a",
       "skill": "notchlet-mcp"
     },
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-plan/SKILL.md",
-      "sha256": "da775576584e585d5743e60a6bbb5b436cbc1e0a8f9a61ead634e1baa35ac27d",
+      "sha256": "8c88d521a2d4474deccbe4aa74fc3b5872a2819f8909e214c860325160b3dc00",
       "skill": "notchlet-plan"
     },
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-platform/SKILL.md",
-      "sha256": "7cae8d0d8fe73058295f52b8cabd6b51688c23737bb2481545c9cd4c726a766d",
+      "sha256": "271750157da20c4a9b28d141c31f56de9df4a487e705db0e86302b5ff0cf72c9",
       "skill": "notchlet-platform"
     },
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-review/SKILL.md",
-      "sha256": "edb8027346cce8d2f352d7d6027dee24a402ebd68bd638fa0527d456530c0553",
+      "sha256": "d9eccf10450bfdd917d20c8387dabf11307390b368517c57f213e135af04bafe",
       "skill": "notchlet-review"
     },
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-super/SKILL.md",
-      "sha256": "db67c63083172df8c3d02861e5e2fb27ad2bf3a9be5ed03fb3c374f93fa9bae6",
+      "sha256": "8c6f1dcff478bb9d92959232c58f3fa364a664c2159db88adb5691638b4a38ba",
       "skill": "notchlet-super"
     },
     {
       "client": "agent",
+      "path": "guidance/generated/agent/notchlet-cli/SKILL.md",
+      "sha256": "9e1c454c8787d81bc41ec3d10416223f24bf42321b23e5def81aee83388de1ef",
+      "skill": "notchlet-cli"
+    },
+    {
+      "client": "agent",
+      "path": "guidance/generated/agent/notchlet-close/SKILL.md",
+      "sha256": "f523e5a5b115c67a6db86535a8ca0f459daf5c153ba6505c86a2c2cc37c6ec95",
+      "skill": "notchlet-close"
+    },
+    {
+      "client": "agent",
       "path": "guidance/generated/agent/notchlet-deliver/SKILL.md",
-      "sha256": "e396099e0a9e2af9748a13293f062147dce6682a7df6b7a96a40fa1ebdb751b0",
+      "sha256": "a82e2aebef03e76d3000dd0612e1e371409848ab03aec4e558973fac1331ce94",
       "skill": "notchlet-deliver"
     },
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-implement/SKILL.md",
-      "sha256": "8a050d01e5abe49cce217bdc5ddf51952fccbfcd9c59379b33db27055dfc5600",
+      "sha256": "a2c51ee84b4fff09177c8fa0ca66ebcd68d6328dd80492809ba481c62eb260f8",
       "skill": "notchlet-implement"
     },
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-init/SKILL.md",
-      "sha256": "4aa279d5baaf158c680dac312b4aac8c434d1c9b4056a53f661f630d34170905",
+      "sha256": "35d4e7747a3ed9360ccbf8f16fa64f3efc021db31fde1e0bafc129b99e2ef8a8",
       "skill": "notchlet-init"
     },
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-mcp/SKILL.md",
-      "sha256": "c752fa6eac0198f9a9716ca8db4a1a35f0615a54a48d914c2145d1f066989dca",
+      "sha256": "cb0278af2ad9b71bf2f10d466c81e1ef8e2e9f6378d8b6dc400b212123ba286a",
       "skill": "notchlet-mcp"
     },
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-plan/SKILL.md",
-      "sha256": "da775576584e585d5743e60a6bbb5b436cbc1e0a8f9a61ead634e1baa35ac27d",
+      "sha256": "8c88d521a2d4474deccbe4aa74fc3b5872a2819f8909e214c860325160b3dc00",
       "skill": "notchlet-plan"
     },
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-platform/SKILL.md",
-      "sha256": "7cae8d0d8fe73058295f52b8cabd6b51688c23737bb2481545c9cd4c726a766d",
+      "sha256": "271750157da20c4a9b28d141c31f56de9df4a487e705db0e86302b5ff0cf72c9",
       "skill": "notchlet-platform"
     },
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-review/SKILL.md",
-      "sha256": "edb8027346cce8d2f352d7d6027dee24a402ebd68bd638fa0527d456530c0553",
+      "sha256": "d9eccf10450bfdd917d20c8387dabf11307390b368517c57f213e135af04bafe",
       "skill": "notchlet-review"
     },
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-super/SKILL.md",
-      "sha256": "db67c63083172df8c3d02861e5e2fb27ad2bf3a9be5ed03fb3c374f93fa9bae6",
+      "sha256": "8c6f1dcff478bb9d92959232c58f3fa364a664c2159db88adb5691638b4a38ba",
       "skill": "notchlet-super"
     }
   ]

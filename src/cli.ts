@@ -2962,7 +2962,7 @@ Options:
         if (!changeRef) fail('usage_error', usage, 'Provide a change name or ID.', 64);
         const id = await resolveChangeRef(root, changeRef);
         const change = await readChange(root, id);
-        const preview = await previewCapabilityClose(root, id);
+        const preview = await previewCapabilityClose(root, id, {}, { acceptArtifactBasis: args.includes('--accept-artifact-basis') });
         const planInspection = await inspectPlan(root, change);
         if (args.includes('--preview')) {
           if (json) { print({ ...preview, plan: planInspection, planDrift: planInspection.drift }); }
