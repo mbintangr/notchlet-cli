@@ -260,15 +260,19 @@ test('an offline create journals pending-create and a retry adopts instead of du
 });
 
 test('sync push --tree without --yes previews every node and writes nothing', async () => {
-  const f = await treeFixture();
+  const f = await treeFixture([
+    { id: 99, productId: 31, parentId: null, itemType: 'STORY', title: 'Login', key: 'NT-99', status: 'TODO', description: 'Unrelated root story.', updatedAt: '2026-01-01T00:00:00.000Z' },
+  ]);
   try {
     await scaffoldNode(f.root, { name: 'Auth', itemType: 'EPIC' });
     await scaffoldNode(f.root, { name: 'Login', itemType: 'STORY', parent: 'auth' });
     const writesBefore = f.requests.filter(request => request.method !== 'GET').length;
     const preview = await syncTree(f.root, 'auth', 'push', { server, fetch: f.fetcher, store: f.store });
     assert.deepEqual(preview.nodes.map(node => [node.relativePath, node.state]), [['auth', 'preview'], ['auth/login', 'preview']]);
+    assert.deepEqual((preview.nodes[0].preview as any)?.backlogItem, { action: 'create', itemType: 'EPIC', title: 'Auth' });
+    assert.deepEqual((preview.nodes[1].preview as any)?.backlogItem, { action: 'create', itemType: 'STORY', title: 'Login', parentRelativePath: 'auth' });
     assert.equal(f.requests.filter(request => request.method !== 'GET').length, writesBefore);
-    assert.equal(f.allItems.size, 0);
+    assert.equal(f.allItems.size, 1);
     assert.equal(f.changes.size, 0);
     assert.equal((await readdir(path.join(f.root, '.notchlet', '.local', 'sync')).catch(() => [] as string[])).length, 0);
     assert.equal((await readBacklogSidecar(path.join(f.root, '.notchlet', 'changes', 'auth')))?.platform.itemId, undefined);

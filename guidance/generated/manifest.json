@@ -1,13 +1,13 @@
 {
   "manifestVersion": 1,
   "source": "skills/notchlet-super/SKILL.md",
-  "sourceVersion": "1.2.3",
-  "sourceSha256": "8c6f1dcff478bb9d92959232c58f3fa364a664c2159db88adb5691638b4a38ba",
+  "sourceVersion": "1.2.4",
+  "sourceSha256": "a46c10e29ef9bbb4269b82bc680eea320f1965282e82a9ae1bbe7360db7c3e82",
   "skillsRepo": "mbintangr/notchlet-skills",
   "skillCount": 10,
   "skills": {
     "notchlet-cli": {
-      "hash": "9e1c454c8787d81bc41ec3d10416223f24bf42321b23e5def81aee83388de1ef",
+      "hash": "817297c6988322879a6a3b7734f58260626b806f21a70e0722c485e02b8adea8",
       "path": "skills/notchlet-cli/SKILL.md"
     },
     "notchlet-close": {
@@ -19,7 +19,7 @@
       "path": "skills/notchlet-deliver/SKILL.md"
     },
     "notchlet-implement": {
-      "hash": "a2c51ee84b4fff09177c8fa0ca66ebcd68d6328dd80492809ba481c62eb260f8",
+      "hash": "4e03eea734598aebb0527fb3e01106fbef349cf2de2962d693e066ad12daaeb4",
       "path": "skills/notchlet-implement/SKILL.md"
     },
     "notchlet-init": {
@@ -31,11 +31,11 @@
       "path": "skills/notchlet-mcp/SKILL.md"
     },
     "notchlet-plan": {
-      "hash": "8c88d521a2d4474deccbe4aa74fc3b5872a2819f8909e214c860325160b3dc00",
+      "hash": "06c960890238f57f7e1f2832100366c45473fae0089ffc4af7e8b8dbe5cca053",
       "path": "skills/notchlet-plan/SKILL.md"
     },
     "notchlet-platform": {
-      "hash": "271750157da20c4a9b28d141c31f56de9df4a487e705db0e86302b5ff0cf72c9",
+      "hash": "d3d3d702549251fb45be2540d409a6b4b94537e8eb5b8216219a093bc1ec11f9",
       "path": "skills/notchlet-platform/SKILL.md"
     },
     "notchlet-review": {
@@ -43,7 +43,7 @@
       "path": "skills/notchlet-review/SKILL.md"
     },
     "notchlet-super": {
-      "hash": "8c6f1dcff478bb9d92959232c58f3fa364a664c2159db88adb5691638b4a38ba",
+      "hash": "a46c10e29ef9bbb4269b82bc680eea320f1965282e82a9ae1bbe7360db7c3e82",
       "path": "skills/notchlet-super/SKILL.md"
     }
   },
@@ -51,7 +51,7 @@
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-cli/SKILL.md",
-      "sha256": "9e1c454c8787d81bc41ec3d10416223f24bf42321b23e5def81aee83388de1ef",
+      "sha256": "817297c6988322879a6a3b7734f58260626b806f21a70e0722c485e02b8adea8",
       "skill": "notchlet-cli"
     },
     {
@@ -69,7 +69,7 @@
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-implement/SKILL.md",
-      "sha256": "a2c51ee84b4fff09177c8fa0ca66ebcd68d6328dd80492809ba481c62eb260f8",
+      "sha256": "4e03eea734598aebb0527fb3e01106fbef349cf2de2962d693e066ad12daaeb4",
       "skill": "notchlet-implement"
     },
     {
@@ -87,13 +87,13 @@
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-plan/SKILL.md",
-      "sha256": "8c88d521a2d4474deccbe4aa74fc3b5872a2819f8909e214c860325160b3dc00",
+      "sha256": "06c960890238f57f7e1f2832100366c45473fae0089ffc4af7e8b8dbe5cca053",
       "skill": "notchlet-plan"
     },
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-platform/SKILL.md",
-      "sha256": "271750157da20c4a9b28d141c31f56de9df4a487e705db0e86302b5ff0cf72c9",
+      "sha256": "d3d3d702549251fb45be2540d409a6b4b94537e8eb5b8216219a093bc1ec11f9",
       "skill": "notchlet-platform"
     },
     {
@@ -105,13 +105,13 @@
     {
       "client": "opencode",
       "path": "guidance/generated/opencode/notchlet-super/SKILL.md",
-      "sha256": "8c6f1dcff478bb9d92959232c58f3fa364a664c2159db88adb5691638b4a38ba",
+      "sha256": "a46c10e29ef9bbb4269b82bc680eea320f1965282e82a9ae1bbe7360db7c3e82",
       "skill": "notchlet-super"
     },
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-cli/SKILL.md",
-      "sha256": "9e1c454c8787d81bc41ec3d10416223f24bf42321b23e5def81aee83388de1ef",
+      "sha256": "817297c6988322879a6a3b7734f58260626b806f21a70e0722c485e02b8adea8",
       "skill": "notchlet-cli"
     },
     {
@@ -129,7 +129,7 @@
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-implement/SKILL.md",
-      "sha256": "a2c51ee84b4fff09177c8fa0ca66ebcd68d6328dd80492809ba481c62eb260f8",
+      "sha256": "4e03eea734598aebb0527fb3e01106fbef349cf2de2962d693e066ad12daaeb4",
       "skill": "notchlet-implement"
     },
     {
@@ -147,13 +147,13 @@
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-plan/SKILL.md",
-      "sha256": "8c88d521a2d4474deccbe4aa74fc3b5872a2819f8909e214c860325160b3dc00",
+      "sha256": "06c960890238f57f7e1f2832100366c45473fae0089ffc4af7e8b8dbe5cca053",
       "skill": "notchlet-plan"
     },
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-platform/SKILL.md",
-      "sha256": "271750157da20c4a9b28d141c31f56de9df4a487e705db0e86302b5ff0cf72c9",
+      "sha256": "d3d3d702549251fb45be2540d409a6b4b94537e8eb5b8216219a093bc1ec11f9",
       "skill": "notchlet-platform"
     },
     {
@@ -165,13 +165,13 @@
     {
       "client": "claude-code",
       "path": "guidance/generated/claude-code/notchlet-super/SKILL.md",
-      "sha256": "8c6f1dcff478bb9d92959232c58f3fa364a664c2159db88adb5691638b4a38ba",
+      "sha256": "a46c10e29ef9bbb4269b82bc680eea320f1965282e82a9ae1bbe7360db7c3e82",
       "skill": "notchlet-super"
     },
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-cli/SKILL.md",
-      "sha256": "9e1c454c8787d81bc41ec3d10416223f24bf42321b23e5def81aee83388de1ef",
+      "sha256": "817297c6988322879a6a3b7734f58260626b806f21a70e0722c485e02b8adea8",
       "skill": "notchlet-cli"
     },
     {
@@ -189,7 +189,7 @@
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-implement/SKILL.md",
-      "sha256": "a2c51ee84b4fff09177c8fa0ca66ebcd68d6328dd80492809ba481c62eb260f8",
+      "sha256": "4e03eea734598aebb0527fb3e01106fbef349cf2de2962d693e066ad12daaeb4",
       "skill": "notchlet-implement"
     },
     {
@@ -207,13 +207,13 @@
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-plan/SKILL.md",
-      "sha256": "8c88d521a2d4474deccbe4aa74fc3b5872a2819f8909e214c860325160b3dc00",
+      "sha256": "06c960890238f57f7e1f2832100366c45473fae0089ffc4af7e8b8dbe5cca053",
       "skill": "notchlet-plan"
     },
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-platform/SKILL.md",
-      "sha256": "271750157da20c4a9b28d141c31f56de9df4a487e705db0e86302b5ff0cf72c9",
+      "sha256": "d3d3d702549251fb45be2540d409a6b4b94537e8eb5b8216219a093bc1ec11f9",
       "skill": "notchlet-platform"
     },
     {
@@ -225,7 +225,7 @@
     {
       "client": "agent",
       "path": "guidance/generated/agent/notchlet-super/SKILL.md",
-      "sha256": "8c6f1dcff478bb9d92959232c58f3fa364a664c2159db88adb5691638b4a38ba",
+      "sha256": "a46c10e29ef9bbb4269b82bc680eea320f1965282e82a9ae1bbe7360db7c3e82",
       "skill": "notchlet-super"
     }
   ]

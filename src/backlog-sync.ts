@@ -561,7 +561,7 @@ interface ResolvedBacklogItem {
   warnings: string[];
 }
 
-async function resolveBacklogItem(root: string, node: ChangeTreeNode, parentItemId: number | undefined, client: BacklogClient, input: BacklogTreeOptions): Promise<ResolvedBacklogItem> {
+async function resolveBacklogItem(root: string, node: ChangeTreeNode, parentItemId: number | undefined, client: BacklogClient, input: BacklogTreeOptions, unlinkedParent = false): Promise<ResolvedBacklogItem> {
   if (!node.backlog) throw new WorkflowError('missing_backlog_sidecar', `${node.relativePath} has no backlog.json sidecar, so it cannot create a platform backlog item.`, 'Create the node with `notchlet change new <name> --as <type>` or import it from the platform.');
   const sidecarProduct = Number(node.backlog.platform.productId);
   const productId = input.productId ?? (Number.isSafeInteger(sidecarProduct) && sidecarProduct > 0 ? sidecarProduct : undefined) ?? await workspaceProductId(root);
@@ -570,7 +570,7 @@ async function resolveBacklogItem(root: string, node: ChangeTreeNode, parentItem
   let remote: RemoteBacklogItem | undefined;
   if (node.backlog.platform.itemId !== undefined) {
     remote = await client.item(node.backlog.platform.itemId);
-  } else {
+  } else if (!unlinkedParent) {
     const matches = (await client.list(productId)).filter(item => item.itemType === node.backlog!.node.itemType && item.title === node.backlog!.node.title && (item.parentId ?? null) === (parentItemId ?? null));
     if (matches.length > 1) throw new WorkflowError('ambiguous_duplicate', `${matches.length} backlog items match ${node.backlog.node.itemType} "${node.backlog.node.title}" under the same parent.`, 'Rename the duplicates on the platform or link the intended item, then retry.');
     remote = matches[0];
@@ -769,15 +769,26 @@ export async function syncTree(root: string, reference: string, action: 'status'
     try {
       if (action === 'push' && node.backlog) {
         if (!client) throw new Error('No backlog client is available.');
-        if (!preview && parentPath && parentItemId === undefined) throw new WorkflowError('parent_not_on_platform', `Parent ${parentPath} is not yet linked to a platform backlog item.`, 'Push the parent first, or run `notchlet sync push --tree` from the tree root.');
-        const resolved = await resolveBacklogItem(root, node, parentItemId, client, { ...options, ...(productId === undefined ? {} : { productId }) });
+        const unlinkedParent = Boolean(parentPath && parentItemId === undefined);
+        if (!preview && unlinkedParent) throw new WorkflowError('parent_not_on_platform', `Parent ${parentPath} is not yet linked to a platform backlog item.`, 'Push the parent first, or run `notchlet sync push --tree` from the tree root.');
+        const resolved = await resolveBacklogItem(root, node, parentItemId, client, { ...options, ...(productId === undefined ? {} : { productId }) }, preview && unlinkedParent);
         warnings.push(...resolved.warnings);
         if (preview) {
-          if (resolved.itemId !== undefined) { itemIds.set(node.relativePath, resolved.itemId); itemIds.set(resolved.relativePath, resolved.itemId); }
+          if (resolved.itemId !== undefined) { itemIds.set(node.relativePath, resolved.itemId); }
           const pushed = await syncPush(root, resolved.relativePath, { ...options });
+          const backlogItem = resolved.createBody
+            ? { action: 'create' as const, itemType: resolved.createBody.itemType, title: resolved.createBody.title, ...(parentPath ? { parentRelativePath: parentPath } : {}), ...(parentItemId === undefined ? {} : { parentItemId }) }
+            : Object.keys(resolved.updateBody).length > 0
+              ? { action: 'update' as const, itemId: resolved.itemId, itemType: resolved.sidecar.node.itemType, title: resolved.sidecar.node.title, fields: Object.keys(resolved.updateBody) }
+              : { action: 'unchanged' as const, itemId: resolved.itemId, itemType: resolved.sidecar.node.itemType, title: resolved.sidecar.node.title };
+          const hasBacklogWrite = Boolean(resolved.createBody || Object.keys(resolved.updateBody).length > 0);
+          const state = pushed.state === 'unchanged' && hasBacklogWrite ? 'preview' : pushed.state;
+          const previewPayload = pushed.preview !== undefined || hasBacklogWrite
+            ? { ...(typeof pushed.preview === 'object' && pushed.preview !== null ? pushed.preview : {}), backlogItem }
+            : undefined;
           results.push({
             relativePath: resolved.relativePath, ...(resolved.itemId === undefined ? {} : { itemId: resolved.itemId }), ...(resolved.key === undefined ? {} : { key: resolved.key }),
-            state: pushed.state, ...(pushed.preview === undefined ? {} : { preview: pushed.preview }), ...(resolved.warnings.length ? { warnings: resolved.warnings } : {}),
+            state, ...(previewPayload === undefined ? {} : { preview: previewPayload }), ...(resolved.warnings.length ? { warnings: resolved.warnings } : {}),
           });
           if (pushed.state === 'conflict') { stopped = true; conflictSeen = true; }
           continue;

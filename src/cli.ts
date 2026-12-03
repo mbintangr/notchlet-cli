@@ -1166,7 +1166,15 @@ Options:
           lines.push(section(`Sync ${action} tree: ${id}`));
           lines.push(kv('Nodes', String(result.nodes.length)));
           if (action === 'push' && !args.includes('--yes')) lines.push(kv('Mode', 'preview (repeat with --yes to write)'));
-          for (const node of result.nodes) lines.push(bullet(`${node.relativePath}${node.itemId === undefined ? '' : ` (#${node.itemId})`} [${node.state}]${node.error ? ` ${node.error}` : ''}${node.conflict ? ` ${node.conflict}` : ''}`));
+          for (const node of result.nodes) {
+            const bi = (node.preview as any)?.backlogItem;
+            const biSummary = bi?.action === 'create'
+              ? ` -> create ${bi.itemType} "${bi.title}"`
+              : bi?.action === 'update'
+                ? ` -> update ${bi.itemType} (${(bi.fields ?? []).join(', ')})`
+                : '';
+            lines.push(bullet(`${node.relativePath}${node.itemId === undefined ? '' : ` (#${node.itemId})`} [${node.state}]${biSummary}${node.error ? ` ${node.error}` : ''}${node.conflict ? ` ${node.conflict}` : ''}`));
+          }
           for (const node of result.nodes) for (const warning of node.warnings ?? []) lines.push(bullet(warn(`${node.relativePath}: ${warning}`)));
           for (const entry of result.remoteOnly) lines.push(bullet(warn(`Remote-only children under item ${entry.parentItemId}: ${entry.itemIds.join(', ')}`)));
           for (const entry of result.imported ?? []) lines.push(bullet(`${entry.dryRun ? 'Would import' : 'Imported'} item ${entry.itemId} under ${entry.parentItemId} (${entry.nodes} node(s)${entry.truncated ? ', truncated' : ''})`));
